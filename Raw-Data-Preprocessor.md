@@ -1,1 +1,0 @@
-In this tutorial, I will explain how to create a new `RawDataPreprocessor` for your new sensor
