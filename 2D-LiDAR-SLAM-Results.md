@@ -17,3 +17,43 @@ As for the real-world scenario, we currently do not have ground-truth informatio
 #### Real-World Dataset
 The dataset has been acquired in the Department of Computer, Control and Management Engineering (DIAG) at Sapienza University of Rome.
 
+###### Final Map and Trajectory: [srrg-mapper2d](https://gitlab.com/srrg-software/srrg_mapper2d)
+[[images/diag_first_floor_srrg_layers_rotated.png]]
+
+###### Final Map and Trajectory: Our Pipeline
+[[images/diag_first_floor_srrg2_rotated.png]]
+
+#### Simulated Datasets
+Here we will report the final APE evaluated on the computed trajectory with both approaches. The simulated platform has been equipped with two laser rangefinders, front and back facing respectively.
+
+##### stage-0
+###### [srrg-mapper2d](https://gitlab.com/srrg-software/srrg_mapper2d) (using only front laser)
+[[images/stage_0_srrg_single.png]]
+###### Our Pipeline (using only front laser)
+[[images/stage_0_srrg2_single.png]]
+###### Our Pipeline (using both lasers)
+[[images/stage_0_srrg2_multi.png]]
+
+##### stage-1
+###### [srrg-mapper2d](https://gitlab.com/srrg-software/srrg_mapper2d) (using only front laser)
+[[images/stage_1_srrg_single.png]]
+###### Our Pipeline (using only front laser)
+[[images/stage_1_srrg2_single.png]]
+###### Our Pipeline (using both lasers)
+[[images/stage_1_srrg2_multi.png]]
+
+##### stage-2
+###### [srrg-mapper2d](https://gitlab.com/srrg-software/srrg_mapper2d) (using only front laser)
+[[images/stage_2_srrg_single.png]]
+###### Our Pipeline (using only front laser)
+[[images/stage_2_srrg2_single.png]]
+###### Our Pipeline (using both lasers)
+[[images/stage_2_srrg2_multi.png]]
+
+##### stage-3
+###### [srrg-mapper2d](https://gitlab.com/srrg-software/srrg_mapper2d) (using only front laser)
+[[images/stage_3_srrg_single.png]]
+###### Our Pipeline (using only front laser)
+[[images/stage_3_srrg2_single.png]]
+###### Our Pipeline (using both lasers)
+[[images/stage_3_srrg2_multi.png]]
