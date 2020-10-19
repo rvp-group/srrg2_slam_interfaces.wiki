@@ -7,9 +7,11 @@ The comparison has been performed with the following state-of-the-art systems:
 We used the open-source python tool [EVO](https://github.com/MichaelGrupp/evo) to generate all the following evaluation and plots.
 
 ## Stereo
-The dataset used are KITTI and EuROC, using only their respective stereo images. We converted such datasets both into Rosbags and BOSS format from their original raw data and made them available at the following links:
-- EuROC: [rosbag](https://drive.google.com/drive/folders/1wMAyVt7Vc2Vz5Tda_pWMBfRtWMEeBeR_?usp=sharing) - [BOSS](https://drive.google.com/drive/folders/1C4eDSpR2tASllj5atIt1CiIxy1iSmVm9?usp=sharing)
-- KITTI: [rosbag](#) - [BOSS](https://drive.google.com/drive/folders/1oclt483BUNtD1tQrD80F9pOoHUe0BUqF?usp=sharing)
+The dataset used are KITTI and EuROC, using only their respective stereo images. We converted such datasets from their original data format into our BOSS format and made them available at the following links:
+- EuROC: [BOSS](https://drive.google.com/drive/folders/1C4eDSpR2tASllj5atIt1CiIxy1iSmVm9?usp=sharing)
+- KITTI: [BOSS](https://drive.google.com/drive/folders/1oclt483BUNtD1tQrD80F9pOoHUe0BUqF?usp=sharing)
+
+We also developed some useful tools for conversion from our format into rosbag available [here](https://github.com/srrg-sapienza/srrg2_core) (srrg2_core_ros/src/app/srrg_to_rosbag_converter_app.cpp)
 
 #### KITTI-00
 ###### ProSLAM
